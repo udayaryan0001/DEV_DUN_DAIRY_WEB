@@ -53,7 +53,7 @@ function App() {
               </div>
 
               <h1 className="max-w-3xl text-4xl font-bold leading-tight sm:text-5xl lg:text-7xl">
-                Devdun Milk Products is
+                Devdoon Milk Products is
                 <span className="gradient-text block">coming soon</span>
               </h1>
 
@@ -109,7 +109,7 @@ function App() {
                   <div className="mb-6 flex items-center justify-between">
                     <div>
                       <p className="text-sm font-semibold text-[#2E7D32]">
-                        Devdun Milk Products
+                        Devdoon Milk Products
                       </p>
                       <p className="text-sm text-[#666666]">Premium launch preview</p>
                     </div>
@@ -128,7 +128,7 @@ function App() {
                       <div className="absolute bottom-[11.7rem] h-5 w-10 rounded-full bg-[#4FC3F7] shadow-lg shadow-[#4FC3F7]/40" />
                       <div className="absolute bottom-6 h-32 w-30 rounded-[2rem] bg-white/85" />
                       <div className="absolute bottom-10 flex w-28 flex-col items-center rounded-2xl bg-[#2E7D32] px-3 py-4 shadow-lg">
-                        <span className="text-lg font-bold tracking-wide">DEVDUN</span>
+                        <span className="text-lg font-bold tracking-wide">DEVDOON</span>
                         <span className="mt-1 text-[10px] uppercase tracking-[0.25em] text-white/80">
                           pure dairy
                         </span>

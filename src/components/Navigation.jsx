@@ -64,7 +64,7 @@ export default function Navigation() {
                 <span className={`font-bold text-lg leading-none transition-colors duration-300 ${
                   isScrolled ? 'text-text' : 'text-text'
                 }`}>
-                  Devdun
+                  Devdoon
                 </span>
                 <span className={`text-xs leading-none transition-colors duration-300 ${
                   isScrolled ? 'text-text-light' : 'text-text-light'

@@ -98,7 +98,7 @@ export default function WhyChooseUs() {
             Why Choose Us
           </span>
           <h2 className="heading-2 text-text mb-6">
-            The <span className="gradient-text">Devdun</span> Difference
+            The <span className="gradient-text">Devdoon</span> Difference
           </h2>
           <p className="body-large text-text-light">
             We go the extra mile to ensure every drop of milk meets our
@@ -159,7 +159,7 @@ export default function WhyChooseUs() {
           <div className="inline-flex flex-col sm:flex-row items-center gap-4 p-6 lg:p-8 rounded-3xl bg-gradient-to-r from-primary/5 to-secondary/5 border border-primary/10">
             <div className="text-center sm:text-left">
               <h3 className="text-xl font-bold text-text mb-1">
-                Experience the Devdun difference
+                Experience the Devdoon difference
               </h3>
               <p className="text-text-light">
                 Join thousands of happy customers who trust us daily

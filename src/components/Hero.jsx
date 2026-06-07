@@ -336,7 +336,7 @@ export default function Hero() {
                       <rect x="130" y="240" width="140" height="120" rx="10" fill="url(#labelGradient)" />
                       
                       {/* Label Text */}
-                      <text x="200" y="280" textAnchor="middle" fill="white" fontSize="20" fontWeight="bold" fontFamily="system-ui">DEVDUN</text>
+                      <text x="200" y="280" textAnchor="middle" fill="white" fontSize="20" fontWeight="bold" fontFamily="system-ui">DEVDOON</text>
                       <text x="200" y="305" textAnchor="middle" fill="rgba(255,255,255,0.8)" fontSize="10" fontFamily="system-ui">PREMIUM QUALITY</text>
                       <text x="200" y="330" textAnchor="middle" fill="white" fontSize="12" fontWeight="600" fontFamily="system-ui">FRESH MILK</text>
                       <text x="200" y="345" textAnchor="middle" fill="rgba(255,255,255,0.6)" fontSize="8" fontFamily="system-ui">500ml</text>
